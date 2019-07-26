@@ -3,9 +3,9 @@
 ## 一、简介
 postman是一款功能强大的网页调试和模拟发送HTTP请求的Chrome插件，支持几乎所有类型的HTTP请求，操作简单且方便。
 ## 二、安装
-方式一、直接安装postman软件
+* 方式一、直接安装postman软件
 下载地址：https://www.getpostman.com/downloads/
-方式二、Chrome浏览器下载Postman插件
+* 方式二、Chrome浏览器下载Postman插件
 打开搜索chrome的网上应用店搜索postman,添加插件到chrome。
 如果打不开chrome网上应用店可以下载一个.crx拓展名的离线Chrome插件。
 ![](http://www.showloading.com/190726_1.jpg)
