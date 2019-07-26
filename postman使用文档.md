@@ -11,31 +11,31 @@ postman是一款功能强大的网页调试和模拟发送HTTP请求的Chrome插
 ![](http://www.showloading.com/190726_1.jpg)
 ### 三、功能介绍
 ![](http://www.showloading.com/190726_2.png)
-1.History:顾名思义就是发送的历史记录
-2.Collections:在Postman中，Collection类似文件夹，可以把同一个项目的请求放在一个Collection里方便管理和分享。
-3.黑字就是接口的名称
-4.选择HTTP方法的地方，常用的有GET、POST。
-5.请求URL，两层大括号表示这是一个环境变量，可以在14的位置选择当前的environment，环境变量就会被替换成该environment里variable的值。
-6.点击可以设置URL参数的key和value
-7.点击发送请求
-8.点击保存请求到Collection，如果要另存为的话，可以点击右边的下箭头
-9.设置鉴权参数，可以用OAuth之类的。
-10.自定义HTTP Header。
-11.设置Request body，11的下面那里显示的就是body的内容
-12.在发起请求之前执行的脚本。
-13.在收到response之后执行的测试，测试的结果会显示在Response里的test Result的位置
-13_1.13下面的一排选择:
-form-data:它会将表单的数据处理为一条消息，以标签为单元，用分隔符分开。既可以上传键值对，也可以上传文件。
-x-www-form-urlencoded会将表单内的数据转换为键值对,如：name=leyangjun&age =28&work＝meituan。
-raw:可上传任意格式的文本，可以上传text、json、xml、html等各种文本类型
-binary:只可上传二进制数据，通常用来上传文件，由于没有键值，所以一次只能上传一个文件。。
-14.设置environment variables(环境变量)和global variables(全局变量)，点击右边的眼睛可以快速查看当前的变量。
+* 1.History:顾名思义就是发送的历史记录
+* 2.Collections:在Postman中，Collection类似文件夹，可以把同一个项目的请求放在一个Collection里方便管理和分享。
+* 3.黑字就是接口的名称
+* 4.选择HTTP方法的地方，常用的有GET、POST。
+* 5.请求URL，两层大括号表示这是一个环境变量，可以在14的位置选择当前的environment，环境变量就会被替换成该environment里variable的值。
+* 6.点击可以设置URL参数的key和value
+* 7.点击发送请求
+* 8.点击保存请求到Collection，如果要另存为的话，可以点击右边的下箭头
+* 9.设置鉴权参数，可以用OAuth之类的。
+* 10.自定义HTTP Header。
+* 11.设置Request body，11的下面那里显示的就是body的内容
+* 12.在发起请求之前执行的脚本。
+* 13.在收到response之后执行的测试，测试的结果会显示在Response里的test Result的位置
+* 13_1.13下面的一排选择:
+   * form-data:它会将表单的数据处理为一条消息，以标签为单元，用分隔符分开。既可以上传键值对，也可以上传文件。
+   * x-www-form-urlencoded会将表单内的数据转换为键值对,如：name=leyangjun&age =28&work＝meituan。
+   * raw:可上传任意格式的文本，可以上传text、json、xml、html等各种文本类型
+   * binary:只可上传二进制数据，通常用来上传文件，由于没有键值，所以一次只能上传一个文件。。
+* 14.设置environment variables(环境变量)和global variables(全局变量)，点击右边的眼睛可以快速查看当前的变量。
 ![](http://www.showloading.com/190726_3.png)
-1.请求返回信息
-2.返回数据的格式，Pretty可以看到格式化后的JSON，Raw就是未经处理的数据，Preview可以预览HTML页面
-3.status请求状态 Time请求返回时间
-5.环境变量
-6.全局变量
+* 1.请求返回信息
+* 2.返回数据的格式，Pretty可以看到格式化后的JSON，Raw就是未经处理的数据，Preview可以预览HTML页面
+* 3.status请求状态 Time请求返回时间
+* 5.环境变量
+* 6.全局变量
 ### 四、脚本处理常用命令
 1.Pre-request Script 
 ```js
